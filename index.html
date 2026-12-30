@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hari Prabhu | B.E. EEE & Aspiring Embedded Engineer</title>
+  <meta name="description" content="Portfolio of Hari Prabhu, First-Year B.E. Electrical & Electronics Engineering student at KPR Institute of Engineering and Technology (Class of 2030)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            electric: '#2563EB',
+            teal: '#0D9488',
+            amber: '#F59E0B',
+            coral: '#F43F5E',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #F8FAFC;
+      color: #0F172A;
+    }
+    .grid-bg {
+      background-image: radial-gradient(rgba(37, 99, 235, 0.12) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+    .card-hover {
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 35px -12px rgba(15, 23, 42, 0.12);
+    }
+    .modal-backdrop {
+      background: rgba(15, 23, 42, 0.55);
+      backdrop-filter: blur(6px);
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-blue-600 selection:text-white">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 bg-white/85 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-2.5 font-extrabold text-lg tracking-tight text-slate-900">
+        <span class="w-8 h-8 rounded-lg bg-gradient-to-br from-blue-600 via-teal-500 to-amber-500 text-white flex items-center justify-center font-mono text-sm font-bold shadow-sm">HP</span>
+        <span>Hari<span class="text-blue-600">.</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-600">
+        <a href="#about" class="hover:text-blue-600 transition-colors">About</a>
+        <a href="#skills" class="hover:text-teal-600 transition-colors">Skills</a>
+        <a href="#projects" class="hover:text-amber-600 transition-colors">Projects</a>
+        <a href="#achievements" class="hover:text-rose-600 transition-colors">Achievements</a>
+        <a href="#contact" class="px-4 py-2 rounded-full bg-slate-900 text-white hover:bg-blue-600 transition-colors">Contact</a>
+      </nav>
+      <a href="#contact" class="md:hidden px-3.5 py-1.5 rounded-full bg-slate-900 text-white text-xs font-semibold">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative overflow-hidden grid-bg pt-16 pb-20 md:pt-24 md:pb-28">
+    <div class="absolute -top-24 -left-24 w-72 h-72 bg-blue-400/20 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute top-12 -right-24 w-80 h-80 bg-teal-400/20 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute -bottom-24 left-1/3 w-72 h-72 bg-amber-300/20 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="relative max-w-6xl mx-auto px-5 grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-blue-200 shadow-sm text-xs font-semibold text-blue-700">
+          <span class="w-2 h-2 rounded-full bg-teal-500 animate-pulse"></span>
+          B.E. EEE &bull; Class of 2030 &bull; KPRIET
+        </div>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 leading-[1.1]">
+          Hi, I'm <span class="bg-gradient-to-r from-blue-600 via-teal-500 to-rose-500 bg-clip-text text-transparent">Hari Prabhu</span>
+        </h1>
+        <p class="text-lg sm:text-xl font-medium text-slate-600 max-w-2xl leading-relaxed">
+          First-year Electrical &amp; Electronics Engineering student passionate about <span class="text-slate-900 font-semibold">Embedded Systems</span>, microcontroller prototyping, and bridging hardware circuits with intelligent software.
+        </p>
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="#projects" class="px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold shadow-lg shadow-blue-600/25 transition-all">
+            View My Work
+          </a>
+          <a href="#contact" class="px-6 py-3 rounded-xl bg-white hover:bg-slate-50 text-slate-800 border border-slate-300 font-semibold transition-all">
+            Get in Touch
+          </a>
+        </div>
+      </div>
+
+      <!-- Profile Highlight Card -->
+      <div class="lg:col-span-5">
+        <div class="bg-white rounded-3xl p-7 border border-slate-200 shadow-xl shadow-slate-200/60 relative overflow-hidden">
+          <div class="h-1.5 w-full bg-gradient-to-r from-blue-600 via-teal-500 via-amber-400 to-rose-500 absolute top-0 left-0"></div>
+          <div class="flex items-center gap-4 mb-6">
+            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-blue-600 to-teal-500 text-white flex items-center justify-center font-extrabold text-2xl shadow-md">
+              HP
+            </div>
+            <div>
+              <h2 class="text-xl font-bold text-slate-900">Hari Prabhu</h2>
+              <p class="text-sm font-medium text-teal-600">Aspiring Embedded Engineer</p>
+            </div>
+          </div>
+          <div class="space-y-3 text-sm">
+            <div class="flex justify-between py-2.5 border-b border-slate-100">
+              <span class="text-slate-500 font-medium">Institution</span>
+              <span class="text-slate-900 font-semibold text-right">KPR Institute of Eng. &amp; Tech</span>
+            </div>
+            <div class="flex justify-between py-2.5 border-b border-slate-100">
+              <span class="text-slate-500 font-medium">Degree</span>
+              <span class="text-slate-900 font-semibold">B.E. Electrical &amp; Electronics</span>
+            </div>
+            <div class="flex justify-between py-2.5 border-b border-slate-100">
+              <span class="text-slate-500 font-medium">Expected Grad</span>
+              <span class="text-slate-900 font-mono font-semibold">2030</span>
+            </div>
+            <div class="flex justify-between py-2.5">
+              <span class="text-slate-500 font-medium">Core Focus</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 font-semibold text-xs">Embedded &amp; IoT</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Education -->
+  <section id="about" class="py-20 bg-white border-y border-slate-200/70">
+    <div class="max-w-6xl mx-auto px-5 grid md:grid-cols-12 gap-10 items-start">
+      <div class="md:col-span-5">
+        <span class="text-xs font-mono font-semibold uppercase tracking-widest text-blue-600">01 / About Me</span>
+        <h2 class="text-3xl font-extrabold text-slate-900 mt-2">Turning circuits &amp; code into real-world hardware.</h2>
+      </div>
+      <div class="md:col-span-7 space-y-5 text-slate-600 leading-relaxed text-[15.5px]">
+        <p>
+          I am a first-year B.E. Electrical and Electronics Engineering student at <strong class="text-slate-900">KPR Institute of Engineering and Technology</strong>, graduating in <strong class="text-slate-900">2030</strong>. My goal is to become an <strong class="text-slate-900">Embedded Systems Engineer</strong> specializing in reliable firmware, sensor integration, and custom PCB design.
+        </p>
+        <p>
+          Even in my first year, I enjoy learning by building—from rapid prototyping during a 24-hour hackathon with Arduino and ESP32 to simulating systems in MATLAB &amp; Simulink and designing schematics in KiCad.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-20 max-w-6xl mx-auto px-5">
+    <div class="mb-12">
+      <span class="text-xs font-mono font-semibold uppercase tracking-widest text-teal-600">02 / Technical Toolkit</span>
+      <h2 class="text-3xl font-extrabold text-slate-900 mt-2">Skills &amp; Engineering Tools</h2>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="bg-white rounded-2xl p-6 border border-blue-200/80 card-hover">
+        <div class="w-10 h-10 rounded-xl bg-blue-100 text-blue-600 flex items-center justify-center font-mono font-bold mb-4">&lt;/&gt;</div>
+        <h3 class="font-bold text-slate-900 mb-3">Programming</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="px-2.5 py-1 rounded-lg bg-blue-50 text-blue-700 text-xs font-semibold">C / Embedded C</span>
+          <span class="px-2.5 py-1 rounded-lg bg-blue-50 text-blue-700 text-xs font-semibold">C++</span>
+          <span class="px-2.5 py-1 rounded-lg bg-blue-50 text-blue-700 text-xs font-semibold">Python</span>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-teal-200/80 card-hover">
+        <div class="w-10 h-10 rounded-xl bg-teal-100 text-teal-600 flex items-center justify-center font-mono font-bold mb-4">MCU</div>
+        <h3 class="font-bold text-slate-900 mb-3">Hardware &amp; IoT</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="px-2.5 py-1 rounded-lg bg-teal-50 text-teal-700 text-xs font-semibold">Arduino</span>
+          <span class="px-2.5 py-1 rounded-lg bg-teal-50 text-teal-700 text-xs font-semibold">ESP32</span>
+          <span class="px-2.5 py-1 rounded-lg bg-teal-50 text-teal-700 text-xs font-semibold">Sensor Interfacing</span>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-amber-200/80 card-hover">
+        <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center font-mono font-bold mb-4">SIM</div>
+        <h3 class="font-bold text-slate-900 mb-3">Simulation &amp; EDA</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-800 text-xs font-semibold">MATLAB</span>
+          <span class="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-800 text-xs font-semibold">Simulink</span>
+          <span class="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-800 text-xs font-semibold">KiCad PCB</span>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-rose-200/80 card-hover">
+        <div class="w-10 h-10 rounded-xl bg-rose-100 text-rose-600 flex items-center justify-center font-mono font-bold mb-4">LAB</div>
+        <h3 class="font-bold text-slate-900 mb-3">Core EEE Tools</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="px-2.5 py-1 rounded-lg bg-rose-50 text-rose-700 text-xs font-semibold">Circuit Analysis</span>
+          <span class="px-2.5 py-1 rounded-lg bg-rose-50 text-rose-700 text-xs font-semibold">Breadboarding</span>
+          <span class="px-2.5 py-1 rounded-lg bg-rose-50 text-rose-700 text-xs font-semibold">Multimeter Testing</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-20 bg-white border-y border-slate-200/70">
+    <div class="max-w-6xl mx-auto px-5">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="text-xs font-mono font-semibold uppercase tracking-widest text-amber-600">03 / Featured Work</span>
+          <h2 class="text-3xl font-extrabold text-slate-900 mt-2">Projects &amp; Prototypes</h2>
+        </div>
+        <div class="flex flex-wrap gap-2" id="filter-buttons">
+          <button data-filter="all" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-slate-900 text-white transition-all">All</button>
+          <button data-filter="embedded" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-blue-50 hover:text-blue-700 transition-all">Embedded</button>
+          <button data-filter="simulation" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-amber-50 hover:text-amber-700 transition-all">Simulation</button>
+          <button data-filter="pcb" class="filter-btn px-4 py-1.5 rounded-full text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-teal-50 hover:text-teal-700 transition-all">PCB &amp; Design</button>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="projects-grid">
+        <!-- Project 1 -->
+        <article data-category="embedded" class="project-card bg-slate-50 rounded-2xl p-6 border border-slate-200 card-hover flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-2.5 py-1 rounded-full bg-blue-100 text-blue-700 text-xs font-bold">24-Hr Hackathon</span>
+              <span class="font-mono text-xs text-slate-400">01</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">Smart Embedded Hackathon Prototype</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+              Built a rapid end-to-end hardware-software prototype in 24 hours integrating Arduino, ESP32 wireless telemetry, MATLAB/Simulink modeling, KiCad schematics, and Python scripting.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="px-2 py-0.5 rounded bg-white border border-slate-200 text-[11px] font-mono text-slate-700">ESP32</span>
+              <span class="px-2 py-0.5 rounded bg-white border border-slate-200 text-[11px] font-mono text-slate-700">Arduino</span>
+              <span class="px-2 py-0.5 rounded bg-white border border-slate-200 text-[11px] font-mono text-slate-700">Python</span>
+              <span class="px-2 py-0.5 rounded bg-white border border-slate-200 text-[11px] font-mono text-slate-700">MATLAB</span>
+            </div>
+          </div>
+          <button onclick="openModal('hackathon')" class="w-full py-2.5 rounded-xl bg-white border border-slate-300 hover:border-blue-600 hover:text-blue-600 text-sm font-semibold transition-colors">
+            View Details &rarr;
+          </button>
+        </article>
+
+        <!-- Project 2 -->
+        <article data-category="simulation" class="project-card bg-slate-50 rounded-2xl p-6 border border-slate-200 card-hover flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-2.5 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold">Simulation</span>
+              <span class="font-mono text-xs text-slate-400">02</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">MATLAB &amp; Simulink System Modeling</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+              Modeled electrical circuits and dynamic signal responses using Simulink blocks and MATLAB scripts to validate behavior before physical hardware assembly.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="px-2 py-0.5 rounded bg-white border border-slate-200 text-[11px] font-mono text-slate-700">MATLAB</span>
+              <span class="px-2 py-0.5 rounded bg-white border border-slate-200 text-[11px] font-mono text-slate-700">Simulink</span>
+            </div>
+          </div>
+          <button onclick="openModal('simulink')" class="w-full py-2.5 rounded-xl bg-white border border-slate-300 hover:border-amber-600 hover:text-amber-600 text-sm font-semibold transition-colors">
+            View Details &rarr;
+          </button>
+        </article>
+
+        <!-- Project 3 -->
+        <article data-category="pcb" class="project-card bg-slate-50 rounded-2xl p-6 border border-slate-200 card-hover flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="px-2.5 py-1 rounded-full bg-teal-100 text-teal-800 text-xs font-bold">PCB &amp; Hardware</span>
+              <span class="font-mono text-xs text-slate-400">03</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-2">KiCad Schematic &amp; Board Layout</h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+              Designed clean microcontroller schematic layouts and footprint routing in KiCad, focusing on organized power distribution and compact embedded form factors.
+            </p>
+            <div class="flex flex-wrap gap-1.5 mb-5">
+              <span class="px-2 py-0.5 rounded bg-white border border-slate-200 text-[11px] font-mono text-slate-700">KiCad</span>
+              <span class="px-2 py-0.5 rounded bg-white border border-slate-200 text-[11px] font-mono text-slate-700">PCB Design</span>
+            </div>
+          </div>
+          <button onclick="openModal('kicad')" class="w-full py-2.5 rounded-xl bg-white border border-slate-300 hover:border-teal-600 hover:text-teal-600 text-sm font-semibold transition-colors">
+            View Details &rarr;
+          </button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements Section -->
+  <section id="achievements" class="py-20 max-w-6xl mx-auto px-5">
+    <div class="mb-10">
+      <span class="text-xs font-mono font-semibold uppercase tracking-widest text-rose-600">04 / Milestones</span>
+      <h2 class="text-3xl font-extrabold text-slate-900 mt-2">Hackathons &amp; Activities</h2>
+    </div>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="bg-white rounded-2xl p-6 border-l-4 border-l-blue-600 border border-slate-200 shadow-sm">
+        <div class="flex items-center justify-between mb-2">
+          <h3 class="font-bold text-lg text-slate-900">24-Hour Engineering Hackathon</h3>
+          <span class="text-xs font-mono font-semibold text-blue-600 bg-blue-50 px-2.5 py-1 rounded-full">Hardware &amp; IoT</span>
+        </div>
+        <p class="text-sm text-slate-600 leading-relaxed">
+          Collaborated under a 24-hour deadline to design, simulate, and prototype an embedded solution combining Arduino, ESP32, MATLAB/Simulink, KiCad, and Python.
+        </p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 border-l-4 border-l-rose-500 border border-slate-200 shadow-sm">
+        <div class="flex items-center justify-between mb-2">
+          <h3 class="font-bold text-lg text-slate-900">Technical Paper Presentation</h3>
+          <span class="text-xs font-mono font-semibold text-rose-600 bg-rose-50 px-2.5 py-1 rounded-full">Research</span>
+        </div>
+        <p class="text-sm text-slate-600 leading-relaxed">
+          Presented technical concepts and engineering insights at a symposium, strengthening skills in technical documentation, structured problem-solving, and public speaking.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 bg-slate-900 text-white">
+    <div class="max-w-6xl mx-auto px-5 grid lg:grid-cols-12 gap-12">
+      <div class="lg:col-span-5 space-y-6">
+        <span class="text-xs font-mono font-semibold uppercase tracking-widest text-teal-400">05 / Connect</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold leading-tight">Let's build something awesome together.</h2>
+        <p class="text-slate-400 leading-relaxed">
+          Open to collaborating on embedded projects, hackathons, workshops, and learning opportunities in EEE and IoT.
+        </p>
+
+        <div class="space-y-3 pt-2">
+          <button onclick="copyText('hariprabhu9007@gmail.com', 'Email copied!')" class="w-full flex items-center justify-between p-4 rounded-xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700 transition-colors text-left">
+            <div>
+              <p class="text-xs text-slate-400">Email</p>
+              <p class="font-mono text-sm text-white">hariprabhu9007@gmail.com</p>
+            </div>
+            <span class="text-xs font-semibold text-teal-400">Copy</span>
+          </button>
+
+          <button onclick="copyText('9003472791', 'Phone number copied!')" class="w-full flex items-center justify-between p-4 rounded-xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700 transition-colors text-left">
+            <div>
+              <p class="text-xs text-slate-400">Phone</p>
+              <p class="font-mono text-sm text-white">+91 9003472791</p>
+            </div>
+            <span class="text-xs font-semibold text-amber-400">Copy</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7">
+        <form id="contact-form" class="bg-slate-800/60 border border-slate-700 rounded-2xl p-6 sm:p-8 space-y-4">
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 mb-1.5">Your Name</label>
+              <input type="text" required placeholder="Alex Kumar" class="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:border-blue-500 text-sm" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-300 mb-1.5">Your Email</label>
+              <input type="email" required placeholder="alex@example.com" class="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:border-teal-500 text-sm" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-300 mb-1.5">Message</label>
+            <textarea rows="4" required placeholder="Hi Hari, I'd love to collaborate on..." class="w-full px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:border-amber-500 text-sm"></textarea>
+          </div>
+          <button type="submit" class="w-full py-3 rounded-xl bg-gradient-to-r from-blue-600 via-teal-500 to-blue-600 text-white font-bold text-sm hover:opacity-95 transition-opacity">
+            Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-slate-950 text-slate-500 py-6 text-center text-xs border-t border-slate-800">
+    <p>&copy; <span id="year"></span> Hari Prabhu &bull; B.E. EEE, KPR Institute of Engineering and Technology</p>
+  </footer>
+
+  <!-- Project Modal -->
+  <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 modal-backdrop" onclick="closeModal(event)">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative" onclick="event.stopPropagation()">
+      <button onclick="closeModal()" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold">&times;</button>
+      <span id="modal-badge" class="inline-block px-3 py-1 rounded-full text-xs font-bold mb-3"></span>
+      <h3 id="modal-title" class="text-2xl font-extrabold text-slate-900 mb-3"></h3>
+      <p id="modal-desc" class="text-sm text-slate-600 leading-relaxed mb-5"></p>
+      <div id="modal-tags" class="flex flex-wrap gap-2"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-6 right-6 z-50 hidden px-5 py-3 rounded-xl bg-slate-900 text-white text-sm font-semibold shadow-xl border border-slate-700"></div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Filter logic
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.project-card');
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter;
+        filterBtns.forEach(b => {
+          b.classList.remove('bg-slate-900', 'text-white');
+          b.classList.add('bg-slate-100', 'text-slate-600');
+        });
+        btn.classList.remove('bg-slate-100', 'text-slate-600');
+        btn.classList.add('bg-slate-900', 'text-white');
+
+        cards.forEach(card => {
+          if (filter === 'all' || card.dataset.category === filter) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Modal data
+    const modalData = {
+      hackathon: {
+        badge: '24-Hour Hackathon',
+        badgeClass: 'bg-blue-100 text-blue-700',
+        title: 'Smart Embedded Hackathon Prototype',
+        desc: 'Designed and built a functional embedded system prototype under a 24-hour deadline. Combined microcontroller programming on Arduino and ESP32 with simulation checks in MATLAB/Simulink, schematic planning in KiCad, and Python-based data handling.',
+        tags: ['Arduino', 'ESP32', 'MATLAB', 'Simulink', 'KiCad', 'Python']
+      },
+      simulink: {
+        badge: 'Simulation & Modeling',
+        badgeClass: 'bg-amber-100 text-amber-800',
+        title: 'MATLAB & Simulink System Modeling',
+        desc: 'Created block-diagram simulations to test circuit behavior, analyze waveforms, and verify control logic before deploying code onto physical embedded hardware.',
+        tags: ['MATLAB', 'Simulink', 'Circuit Analysis']
+      },
+      kicad: {
+        badge: 'PCB & Hardware Design',
+        badgeClass: 'bg-teal-100 text-teal-800',
+        title: 'KiCad Schematic & Board Layout',
+        desc: 'Structured clean electrical schematics and PCB footprints in KiCad for compact microcontroller-based prototypes, practicing proper trace routing and power pin organization.',
+        tags: ['KiCad', 'Schematics', 'PCB Routing']
+      }
+    };
+
+    function openModal(key) {
+      const data = modalData[key];
+      const badge = document.getElementById('modal-badge');
+      badge.textContent = data.badge;
+      badge.className = `inline-block px-3 py-1 rounded-full text-xs font-bold mb-3 ${data.badgeClass}`;
+      document.getElementById('modal-title').textContent = data.title;
+      document.getElementById('modal-desc').textContent = data.desc;
+      document.getElementById('modal-tags').innerHTML = data.tags
+        .map(t => `<span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-mono font-medium">${t}</span>`)
+        .join('');
+      const modal = document.getElementById('project-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('project-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Toast + Copy
+    let toastTimer;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.add('hidden'), 2600);
+    }
+
+    function copyText(text, msg) {
+      navigator.clipboard.writeText(text).then(() => showToast(msg));
+    }
+
+    // Demo form submit
+    document.getElementById('contact-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      e.target.reset();
+      showToast('Message recorded! (Connect Formspree or EmailJS to receive emails directly.)');
+    });
+  </script>
+</body>
+</html>
